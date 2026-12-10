@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">CollegeAlert</string>
+    <string name="no_alerts_text">No campus alerts posted yet.</string>
 </resources>
